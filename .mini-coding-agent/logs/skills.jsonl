@@ -1,0 +1,2 @@
+{"ts": "2026-11-23T02:43:01.354013+00:00", "event": "similarity_check", "prompt": "What skills do you have available?", "scores": {}, "threshold": 0.15, "selected": []}
+{"ts": "2026-11-23T02:43:25.001920+00:00", "event": "similarity_check", "prompt": "what sdlc stage are we on?", "scores": {}, "threshold": 0.15, "selected": []}
