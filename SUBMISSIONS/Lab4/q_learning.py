@@ -202,3 +202,29 @@ class QLearningAgent(Agent):
             print(f"\nSuccess! Reached goal in {steps_taken} steps.")
         else:
             print(f"\nFailed to reach goal within {MAX_STEPS_FINAL} steps. Final state: {current_state}")
+
+
+def main():
+    # Initialize environment
+    env = VacuumEnvironment2d(gridValues)
+    
+    # Create agent
+    agent = QLearningAgent(env)
+    
+    # Training Phase
+    agent.train()
+    
+    # Evaluation Phase: Greedy Run
+    print("\n--- Final Greedy Evaluation ---")
+    path = agent.print_path()
+    
+    start_state = (0, 3)
+    goal_state = (3, 0)
+    
+    if path[-1] == goal_state:
+        print(f"Success! Reached goal in {len(path)-1} steps.")
+    else:
+        print(f"Failed to reach goal. Final state: {path[-1]}")
+
+if __name__ == "__main__":
+    main()
